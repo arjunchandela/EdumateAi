@@ -1,0 +1,6 @@
+{
+  "name": "EduMate AI",
+  "description": "AI-powered student success, skill development, project portfolio, and career-readiness platform for university students. Learn Smarter. Grow Faster. Get Career Ready.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
